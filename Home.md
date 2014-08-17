@@ -1,6 +1,6 @@
-Welcome to the networkx wiki!
+Welcome to the NetworkX wiki!
 
-Design Specification - API Sandbox
+[Design Specification - API Sandbox](Design-Specification)
 
 Developer Notes
  - Guidelines for corner cases
