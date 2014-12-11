@@ -1,5 +1,6 @@
 | Label             | Meaning                                                                                 |
 |:------------------|:----------------------------------------------------------------------------------------|
+| **External**      | Issue caused by external libraries.                                                     |
 | **Declined**      | Reviewed but declined request for change.                                               |
 | **Defect**        | Any non-documentation defect.                                                           |
 | **Documentation** | Any documentation-related issue.                                                        |
