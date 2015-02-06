@@ -1,4 +1,4 @@
-## ## Writing your proposal
+## Writing your proposal
 
 You should include the following information in your proposal:
 
