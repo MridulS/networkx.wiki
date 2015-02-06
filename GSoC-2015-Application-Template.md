@@ -13,7 +13,7 @@ Name
 
 ### You the programmer
 
-In your project proposal let us know about your programming experience. Don't worry if you don't know SymPy or git. Many of our students start fresh. We will teach you what you need to know.
+In your project proposal let us know about your programming experience. Don't worry if you don't know NetworkX or git. Many of our students start fresh. We will teach you what you need to know.
 
 * What platform do you use to code? What editor do you prefer and why?
 * What is your experience programming? Tell us about something you have created.
