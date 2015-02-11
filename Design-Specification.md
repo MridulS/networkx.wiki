@@ -24,5 +24,7 @@ Proposed API for Reporting from Di/Multi/Graph
     - if data is not None: eattr[data] for edge between u,v
     - MultiGraph 
       - if key is None, return eattr_keydict, otherwise look at edge u,v,key
- - adjacency_iter(data=None) - iterator of (n, {nbr:eattr, ...}) This is dict-of-dict... better way??
+ - adjacency_iter(data=None) - iterator of (n, {nbr:eattr, ...})
     - if data is not None: eattr replaced by eattr[data]
+For Directed Graphs we also have in/out_neighbors, in/out_edges, in/out_degree.
+Neighbors and edges are out_neighbors and out_edges. Degree is the sum of in_degree and out_degree.
