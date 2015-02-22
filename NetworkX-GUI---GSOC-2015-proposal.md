@@ -14,13 +14,16 @@ After spending some time writing more bad code and making rookie mistakes, sudde
 * https://github.com/gcetusic/IMUNES - a powerful network simulator
 
 ### The Project  
-The point of the project is to create an interactive, user-friendly graphical interface for NetworkX written in Python's Tkinter module to make it cross platform. A similar project is https://github.com/jsexauer/networkx_viewer/ but the problem is that users using this should be familiar with networkX to draw graphs: "_At this time, neither the attributes not the graph's nodes/edges themselves are editable through the GUI. The GUI is read-only. You should programatically create/update the graph..._". Because the frontend would be separate from the backend right from the start, networkx should actually be implemented as a completely pluggable module - the goal in this project is to use NetworkX and the GUI as a server/client architecture, with every action executed on the drawn graph also executed as a NetworkX command.
+The point of the project is to create an interactive, user-friendly graphical interface for NetworkX written in Python's Tkinter module to make it cross platform. A similar project is https://github.com/jsexauer/networkx_viewer/ but the problem is that it's vastly incomplete and users using this should be familiar with networkX to draw graphs: "_At this time, neither the attributes not the graph's nodes/edges themselves are editable through the GUI. The GUI is read-only. You should programatically create/update the graph..._". Because the frontend would be separate from the backend right from the start, networkx should actually be implemented as a completely pluggable module - the goal in this project is to use NetworkX and the GUI as a server/client architecture, with every action executed on the drawn graph also executed as a NetworkX command.
 
 **Major milestones**   
   1. Basic stub Tkinter GUI with Python classes  
   2. Basic graph generation through the GUI  
-  3. Graph editing interface  
-  4. Algorithm demonstrations on graphs  
+  3. Graph, node and edge editing interface  
+  4. Algorithm execution on graphs
+  5. Algorithm demonstrations on graphs  
+  6. Modularization of networkx
+  7. Comprehensive documentation and test coverage
 
 The IMUNES network simulator could be used as a good reference point for the graphical interface. Basically, it is a sandbox where the user can create a graph with nodes and edges and then run tiny virtual machines with docker/jails/lxc for nodes and connect them together (http://imunes.tel.fer.hr/)
-It's a great network tool but it's in Tcl/Tk and they still use SVN and the project itself is somewhat obscure but it contains the necessary logic for building graphs. The previously mentioned networkx_viewer could also provide useful examples for the networkx logic.
+It's a great network tool but it's in Tcl/Tk and they still use SVN and the project itself is somewhat obscure but it contains the necessary logic for building graphs. The previously mentioned networkx_viewer could also provide useful examples for the networkx code logic.
