@@ -12,4 +12,6 @@ After spending some time writing more bad code and making rookie mistakes, sudde
 * https://github.com/stormpath/stormpath-sdk-python/ - a flexible user managagement API
 * https://github.com/gcetusic/psacct-collector - process accounting software developed during CERN internship
 * https://github.com/gcetusic/IMUNES - a powerful network simulator
-***
+
+### The Project  
+The point of the project is to create an interactive, user-friendly graphical interface for NetworkX written in Python's Tkinter module to make it cross platform. A similar project is https://github.com/jsexauer/networkx_viewer/ but the problem is that users should be familiar with networkX to draw graphs, whereas the goal in this project is to use NetworkX and the GUI as a server/client architecture, with every action executed on the graph available in the GUI.
