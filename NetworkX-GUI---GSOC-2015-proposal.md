@@ -8,7 +8,7 @@ Goran Cetušić  |  Short bio
 ### The Programmer
 A Linux enthusiast every since in 2006 someone installed Ubuntu on my laptop at a yearly Linux InstallFest. Since then I've taken over the organization of the same installfest for a couple of years and even organized and lectured two Linux courses at my college. After writing (mostly) bad C code in Gedit, I've switched to Python and Komodo Edit and it's been kind to me ever since. Except for that time when Komodo Edit deleted 300 lines of code...I'm using Sublime now, with all the benefits of its lint plugins.
 ***
-After spending some time writing more bad code and making rookie mistakes, suddenly I realized I actually have something interesting to show to other developers. Python has served me well in this but I still have a lot to learn. For example, after doing web development for a couple of years, while trying to work around badly written Django code, I've implemented my own Python metaclass. I didn't think I would EVER find a use for those but I did and I think it's the coolest thing I've done in a programming language. Here are examples of some of the projects I've worked on (for a more complete list, please view my GitHub page, some are under NDA)
+After spending some time writing more bad code and making rookie mistakes, suddenly I realized I actually have something interesting to show to other developers. Python has served me well in this but I still have a lot to learn. For example, after doing web development for a couple of years, while trying to work around badly written Django code, I've implemented my own Python metaclass, probably the most abstract thing I've done in a programming language. Here are examples of some of the projects I've worked on (for a more complete list, please view my GitHub page, some are under NDA)
 * https://github.com/stormpath/stormpath-sdk-python/ - a flexible user managagement API
 * https://github.com/gcetusic/psacct-collector - process accounting software developed during CERN internship
 * https://github.com/gcetusic/IMUNES - a powerful network simulator
@@ -26,4 +26,5 @@ The point of the project is to create an interactive, user-friendly graphical in
   7. Comprehensive documentation and test coverage
 
 The IMUNES network simulator could be used as a good reference point for the graphical interface. Basically, it is a sandbox where the user can create a graph with nodes and edges and then run tiny virtual machines with docker/jails/lxc for nodes and connect them together (http://imunes.tel.fer.hr/)
-It's a great network tool but it's in Tcl/Tk and they still use SVN and the project itself is somewhat obscure but it contains the necessary logic for building graphs. The previously mentioned networkx_viewer could also provide useful examples for the networkx code logic.
+It's a great network tool but it's in Tcl/Tk and they still use SVN and the project itself is somewhat obscure but it contains the necessary logic for building graphs. The previously mentioned networkx_viewer could also provide useful examples for the networkx code logic.  
+***
