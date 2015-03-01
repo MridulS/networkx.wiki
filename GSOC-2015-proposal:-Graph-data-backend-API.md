@@ -28,7 +28,7 @@ Because this project would be implemented as part of GSOC there are a couple of 
 
 ## Timeline  
 ##### Community Bonding period (April 27th - May 25th):  
-* Getting more familiar with the code-base  
+* Getting more familiar with the codebase  
 * Coordinating and defining specifications for related projects  
 * Researching graph-based databases and available graph algorithms  
 
