@@ -39,11 +39,11 @@ Because this project would be implemented as part of GSOC there are a couple of 
 * Extracting the Python dict storage as a module
 
 ##### Week 3 (June 8th - June 14th):
-* Synching design efforts with NetworkX 2.0 API  
-
-##### Week 4 and 5 (June 15th - June 28th):  
 * Implementing the caching system  
 * Extensive cache unit testing  
+
+##### Week 4 and 5 (June 15th - June 28th):  
+* Synching design efforts with NetworkX 2.0 API  
  
 ##### Week 6 (June 29th - July 5th):  
 * Midterm evaluation  
