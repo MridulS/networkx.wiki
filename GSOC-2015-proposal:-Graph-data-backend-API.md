@@ -31,5 +31,14 @@ Because this project would be implemented as part of GSOC there are a couple of 
 * Getting more familiar with the code-base
 * Coordinating and defining specifications for related projects
 * Researching graph-based databases and available graph algorithm
+##### Week 1 (May 25th - May 31st):
+##### Week 2 (June 1st - June 7th):
+##### Week 3 (June 8th - June 14th):
+##### Week 4 (June 15th - June 21st):
+##### Week 5 (June 22nd - June 28th):
+##### Week 6 (June 29th - July 5th):
+* Midterm evaluation
+* Resolving any design problems
+* Maintenance and codebase improvements
 
 ## Schedule information
