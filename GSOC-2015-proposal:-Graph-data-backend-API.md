@@ -42,7 +42,7 @@ Because this project would be implemented as part of GSOC there are a couple of 
 * Implementing the caching system  
 
 ##### Week 4 and 5 (June 15th - June 28th):  
-* Synching design efforts with NetworkX 2.0 API  
+* Synching designs with NetworkX 2.0 API  
 * Extensive cache related unit testing  
  
 ##### Week 6 (June 29th - July 5th):  
