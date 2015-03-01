@@ -30,7 +30,8 @@ Because this project would be implemented as part of GSOC there are a couple of 
 ##### Community Bonding period (April 27th - May 25th):  
 * Getting more familiar with the code-base  
 * Coordinating and defining specifications for related projects  
-* Researching graph-based databases and available graph algorithm  
+* Researching graph-based databases and available graph algorithms  
+
 ##### Week 1 (May 25th - May 31st):  
 ##### Week 2 (June 1st - June 7th):  
 ##### Week 3 (June 8th - June 14th):  
