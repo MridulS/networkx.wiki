@@ -33,17 +33,17 @@ Because this project would be implemented as part of GSOC there are a couple of 
 * Researching graph-based databases and available graph algorithms  
 
 ##### Week 1 (May 25th - May 31st):  
-* Defining clean generic methods for possible backends
+* Defining clean generic methods for possible backends  
 
 ##### Week 2 and 3 (June 1st - June 14th):  
-* Extracting the Python dict storage as a module
+* Extracting the Python dict storage as a module  
 
 ##### Week 3 (June 8th - June 14th):
 * Implementing the caching system  
-* Extensive cache unit testing  
 
 ##### Week 4 and 5 (June 15th - June 28th):  
 * Synching design efforts with NetworkX 2.0 API  
+* Extensive cache related unit testing  
  
 ##### Week 6 (June 29th - July 5th):  
 * Midterm evaluation  
