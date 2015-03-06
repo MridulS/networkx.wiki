@@ -5,6 +5,7 @@
 **E-Mail**: sanketdasgupta@gmail.com <br/>
 **GitHub**: SanketDG <br/>
 **IRC**: sanketdg
+**Bio**: I am currently pursuing Computer Science Engineering in the above mentioned institution. I am in my second semester. When I am not coding, I am either reading books or watching TV shows like True Detective & The Flash.
 
 ## Background
 
@@ -19,7 +20,11 @@ I have been programming in Python for around a year now, taking in the language 
 Yes I use `git` as my primary version control. I am quite proficient in it.
 
 ## About the Project 
------------ TODO -----------
+Networkx has been always a Python library. But there are other popular graph packages such as Boost.Graph(C++), LEMON(C++) and METIS(ANSI C). These packages have far greater performance than NetworkX in some areas.
+
+This is where we need an add-on system. The system should allow modules to be used based on C extensions. More specifically, a `networkx.addons` should be created to house third-party libraries. These optional add-ons will be present inside the NetworkX umbrella.
+
+--To be updated--
 
 ## Timeline 
 
