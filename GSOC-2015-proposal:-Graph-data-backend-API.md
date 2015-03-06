@@ -42,7 +42,7 @@ Because this project would be implemented as part of GSOC there are a couple of 
 * Implementing the caching system  
 
 ##### Week 4 and 5 (June 15th - June 28th):  
-* Synching designs with NetworkX 2.0 API  
+* Syncing designs with NetworkX 2.0 API  
 * Extensive cache related unit testing  
  
 ##### Week 6 (June 29th - July 5th):  
@@ -50,4 +50,13 @@ Because this project would be implemented as part of GSOC there are a couple of 
 * Resolving any design problems  
 * Maintenance and codebase improvements  
 
+##### Week 7 (June 29th - July 5th):  
+FIXME
+
+##### Week 12 - Pencils Down Date (11th Aug - 17th Aug)
+* Buffer Period for completing any incomplete work
+* Making sure the existence of good test coverage and documentation
+* Final syncing of other GSOC projects
+
 ## Schedule information
+During the first 4-5 weeks I would have to work on my masters thesis parallel to GSOC (the network simulator mention in the NetworkX GUI proposal). It's my last year as a student and the deadline for turning it in is the end of July. Even though I would be able to devote at least 4 hrs a day during the period between the start of GSOC and the end of July I would start coding by the beginning of May (during the community bonding period) to get a head start.
