@@ -16,7 +16,7 @@ I made a [couple](https://github.com/SanketDG/djurl) [of](https://github.com/San
 
 I have been programming in Python for around a year now, taking in the language bit by bit. I am proficient in  Python 2.7 and I have been slowly moving to 3. I have written small automation scripts and even wrote algorithms. This is what I love about Python. From Data Science to Web Development to Multibody Dynamics, there is a Python module for everything! For me, I think that the `urllib2` in the standard library is the most advanced feature I have used. Things like list comprehensions, generators and dictionaries have made my life easier.
 
-Yes I have use `git` as my primary version control. I am quite proficient in it.
+Yes I use `git` as my primary version control. I am quite proficient in it.
 
 ## About the Project 
 ----------- TODO -----------
