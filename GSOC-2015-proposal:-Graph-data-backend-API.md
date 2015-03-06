@@ -58,5 +58,7 @@ FIXME
 * Making sure the existence of good test coverage and documentation
 * Final syncing of other GSOC projects
 
+#### Endterm Evaluation (18th Aug - 22nd Aug)
+
 ## Schedule information
 During the first 4-5 weeks I would have to work on my masters thesis parallel to GSOC (the network simulator mention in the NetworkX GUI proposal). It's my last year as a student and the deadline for turning it in is the end of July. Even though I would be able to devote at least 4 hrs a day during the period between the start of GSOC and the end of July I would start coding by the beginning of May (during the community bonding period) to get a head start.
