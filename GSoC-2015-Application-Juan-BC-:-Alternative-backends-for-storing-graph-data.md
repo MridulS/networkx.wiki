@@ -10,17 +10,61 @@
 * **Bitbucket:** https://bitbucket.org/leliel12/
 * **Blog:** http://jbcabral.org
 
-### You the programmer
+### Juan the programmer. 
 
-In your project proposal let us know about your programming experience. Don't worry if you don't know NetworkX or git. Many of our students start fresh. We will teach you what you need to know.
+ What platform do you use to code? What editor do you prefer and why?
 
-* What platform do you use to code? What editor do you prefer and why?
+Actually i only use Linux (xubuntu 14.4) for my daily work, programing mainly
+in Python. As editor of choice i use [Geany](http://geany.org/) because their
+the simplicity and the embedded console inside the editor.
+
 * What is your experience programming? Tell us about something you have created.
-* What is your experience with Python? What are your favorite features of Python that are lacking in most other common programming languages? What, in your opinion, is the most advanced Python language feature or standard library functionality that you have used?
-* What is your favorite feature of NetworkX? Demonstrate it here with a cool example.
+
+I’m a full stack developer and software engineer with extensive Python,
+web programming, and distributed systems experience. I have more than 7 years
+of Python experience and more than 10 in Java and 5 in Javascript.
+
+My two main projects are:
+
+    * [Yatel](http://getyatel.org): Is a bi network tool programmed eternally 
+      in python with some small machine learning support. In this project i 
+      work  with sqlalchemy, numpy, scipy and many other framework. This 
+      project do essentially what this proposal want to do in network-x.
+    * [Poopy](http://poopy.jbcabral.org): Its a proof of concept of writing a 
+      hadoop-like infrastructure on the top of AMQP. The idea behind this is to
+      execute distributed scikit-learn or any python scientific stack library.
+    * [Scikit-Criteria](http://scikit-criteria.org): this is my actual 
+      pet-project for implement some basic (in the first version) 
+      multi-criteria decision analysis methods integrated with the python 
+      stack (first version is for may 2015)
+    * [oTree](http://otree.org) Is a game theory platform full writing in
+      django. Also the application launcher (multiplatform) is fully created
+      by me.
+  
+* What is your experience with Python? What are your favorite features of 
+  Python that are lacking in most other common programming languages? What, in 
+  your opinion, is the most advanced Python language feature or standard 
+  library functionality that you have used?
+  
+I like 2 features.
+
+    1. The meta programming as part of the language itself (and probably is the
+       most advanced feature in python and what other languages lack)
+    2. The zen of python: in my opinion the also called pep20 made all the 
+       majority of the third parties libraries out there to integrate well
+       with all the python ecosystem
+  
+* What is your favorite feature of NetworkX? Demonstrate it here with a cool 
+  example.
+  
+I not experienced enough to build a custom example, but the only thing what im
+implement yatel in the first place is because i need a database backhanded. But
+the integration of all the python scientific stack is the best of networkx for
+me.
+
 * Have you ever used git or another version control system?
 
-### You and your project
+Yes, i experienced in Git, Mercurial and the old guy SVN### You and your project
 
 Answer the following questions in your proposal:
 
