@@ -3,10 +3,15 @@
 ## Basic Information
 
 **Name:** Himanshu Mishra
+
 **University**: [Indian Institute of Technology, Kharagpur](http://en.wikipedia.org/wiki/Indian_Institute_of_Technology_Kharagpur)
+
 **Email:**: himanshu2014iit@gmail.com
+
 **IRC:** orkohunter
+
 **Github:** [OrkoHunter](https://www.github.com/orkohunter)
+
 **Blog:** http://blog.himanshumishra.in
 
 ## Personal Background
