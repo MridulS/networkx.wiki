@@ -117,8 +117,8 @@ plan on your blog.
       to be used in order so you can has a fastes backend in first place
       (like memcached) and slow but more robust as principal storage in the
       second place (like an rdbms or any another thing)
-    * 06-22: Adapt network-x to acept as configuration a iterable of Backend
-      to be used in order so you can has a fastes backend in first place
+    * 06-22: Adapt network-x to accept as configuration a iterable of Backends
+      to be used in order so you can has a fastest backend in first place
       (like memcached) and slow but more robust as principal storage in the
       second place (like an rdbms or any another thing)
     * 06-29: ~Mid term evaluation.
