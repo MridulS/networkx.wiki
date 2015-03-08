@@ -82,9 +82,7 @@
     backends for storing graph data. For example RDBMS, OODB or NO-SQL.
     Without change the core functioaly. I other words, i think it's prosible and
     relative easy, write a wrapper arround sqlalchemy or pydal to replace the old
-    dictionaries. I think (it's a simple brainstorming) pydal is the best choices
-    because they support a really nice set of backends (an some crazy things like
-    IMAP Email protocol) and support migration out of the box.
+    dictionaries. 
 
 * What excites you about this project? Why did you choose it?
 
