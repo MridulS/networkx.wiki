@@ -27,38 +27,47 @@ Because this project would be implemented as part of GSOC there are a couple of 
     * in accordance with the Backend API, create a backend module to store graphs as matrices
 
 ## Timeline  
-##### Community Bonding period (April 27th - May 25th):  
+##### Community Bonding period (27th April - 25th May):  
 * Getting more familiar with the codebase  
 * Coordinating and defining specifications for related projects  
 * Researching graph-based databases and available graph algorithms  
 
-##### Week 1 (May 25th - May 31st):  
+##### Week 1 (25th May - 31st May):  
 * Defining clean generic methods for possible backends  
 
-##### Week 2 and 3 (June 1st - June 14th):  
+##### Week 2 (1st June - 7th June):  
 * Extracting the Python dict storage as a module  
 
-##### Week 3 (June 8th - June 14th):
+##### Week 3 (8th June - 14th June):
 * Implementing the caching system  
 
-##### Week 4 and 5 (June 15th - June 28th):  
+##### Week 4 and 5 (15th June - 28th June):  
 * Syncing designs with NetworkX 2.0 API  
 * Extensive cache related unit testing  
  
-##### Week 6 (June 29th - July 5th):  
+##### Week 6 (29th June - 5th July):  
 * Midterm evaluation  
 * Resolving any design problems  
 * Maintenance and codebase improvements  
 
-##### Week 7 (June 29th - July 5th):  
-FIXME
+##### Week 7-8 (6th July - 19th July): 
+* Implementing a graph backend  
+* Implementing a document store backend  
 
-##### Week 12 - Pencils Down Date (11th Aug - 17th Aug)
-* Buffer Period for completing any incomplete work
-* Making sure the existence of good test coverage and documentation
-* Final syncing of other GSOC projects
+##### Week 9-10 (20th July - 2nd August):  
+* Refining the backend API - make it more flexible  
+* Researching SQL-based backend  
+* Creating stub methods for relational DB specific actions (e.g. migrations)  
+* Implementing some of them if there is time  
 
-#### Endterm Evaluation (18th Aug - 22nd Aug)
+#### Week 11 (3rd August - 13th August):  
+* Buffer Period for completing any incomplete work  
+* Making sure the existence of good test coverage and documentation  
+
+##### Week 12 - Pencils Down Date (14th August - 20th August):  
+* Final syncing of other GSOC projects (merges)  
+
+#### Endterm Evaluation (20th August - 26st August)  
 
 ## Schedule information
 During the first 4-5 weeks I would have to work on my masters thesis parallel to GSOC (the network simulator mention in the NetworkX GUI proposal). It's my last year as a student and the deadline for turning it in is the end of July. Even though I would be able to devote at least 4 hrs a day during the period between the start of GSOC and the end of July I would start coding by the beginning of May (during the community bonding period) to get a head start.
