@@ -14,7 +14,7 @@
 
 As NetworkX moves towards NetworkX 2.0 and an iterator/generator reporting model, implementing a better, less redundant API is a must for NetworkX.
 The central idea of this project (proposal) is to offer to a modernised API, clean up and review the existing code, and update the documentation as required.
-The most important part of the project is to define an appropriate design specification. Further the redesigned API should have a feasible design plan and shouldn't affect (lower) the performance drastically. The next part would be to implement it and do performance testing and compare it with the old API. This will be followed by adjusting the whole code base to  
+The most important part of the project is to define an appropriate design specification. Further the redesigned API should have a feasible design plan and shouldn't affect (lower) the performance drastically. The next part would be to implement it and do performance testing and compare it with the old API. 
 There are many ideas discussed in [#1246](https://github.com/networkx/networkx/issues/1246).
 This new API should be able to give an unified interface to access graph data which should be independent of the base class, it could be OrderedGraph, ThinGraph, etc. which is implemented in [#1314](https://github.com/networkx/networkx/pull/1314). It should also work with alternate backends like a SQL based.
 Currently Di/Multi/Graphs have different APIs, this project would also further investigate the idea of having a unified API for different base classes. [#1246 comment](https://github.com/networkx/networkx/issues/1246#issuecomment-73827675).
@@ -35,4 +35,23 @@ The project will end with updating the documentation, unit tests, adding more ex
 
 ## Timeline 
 
-----------------TODO ---------------
+
+A rough timeline:
+
+##### April 27 - May 25 (Pre GSoC Period)
+* Working on issues and pending PRs in https://github.com/networkx/networkx/milestones/networkx-2.0
+* Discussion about the API Design specification 
+
+#####  May 25 - June 30
+* Working on renaming _iter functions.
+* Updating the documentation and tests as necessary. 
+* Further discussion about the API design.
+* Cleaning and reorganising the current codebase as required and decided. 
+
+##### July 1 - August 21
+* Working on the implementation of the new API design.
+* Cleaning and reorganising the current codebase as required and decided. 
+
+##### August 1 -   (Post GSoC)
+* Continue working on the new API design and get it ready for the next major version release. :)
+
