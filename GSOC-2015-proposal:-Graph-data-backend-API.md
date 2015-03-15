@@ -62,7 +62,7 @@ Because this project would be implemented as part of GSOC there are a couple of 
 
 ##### Week 11 (3rd August - 9th August):  
 * Buffer Period for completing any incomplete work  
-* Making sure the existence of good test coverage and documentation  
+* Making sure there's good test coverage and documentation  
 
 ##### Week 12 - Pencils Down Date (10th August - 16th August):  
 * Final syncing of other GSOC projects (merges)  
