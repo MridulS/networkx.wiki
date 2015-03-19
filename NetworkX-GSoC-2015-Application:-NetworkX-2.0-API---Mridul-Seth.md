@@ -12,13 +12,16 @@ I am currently a second year undergraduate student double majoring in Mathematic
 
 I started using NetworkX in early December,2014 and started contributing to the open source project in early February, 2014. Currently I am working on the following PRs:
 
+* [#1413](https://github.com/networkx/networkx/pull/1413)
+Expose transitive_clousure and antichains in the public API 
+
 * [#1350](https://github.com/networkx/networkx/pull/1350) 
 Added dijkstra versions with weighted nodes
 
 * [#1399](https://github.com/networkx/networkx/pull/1399) 
 Added power function for simple graphs
 
-My PR regarding the data keyword in G.neighbors [#1344](https://github.com/networkx/networkx/pull/1344) lead me to choosing this project for GSoC. Further issues can be seen at https://github.com/networkx/networkx/issues?q=author%3AMridulS 
+My PR regarding the data keyword in G.neighbors [#1344](https://github.com/networkx/networkx/pull/1344) lead me to choose this project for GSoC. Further issues can be seen at https://github.com/networkx/networkx/issues?q=author%3AMridulS 
 
 I plan to invest 40 hours per week during the summer for this project.And about 10-15 hours per week for pre and post GSoC period. I plan to continue working for networkx after GSoC. I will also be writing a weekly blog about the progress during the summer. 
 
@@ -42,7 +45,24 @@ The third part will be implemented at the same time while working on part 1 and 
 Will update this as discussed in [#1382](https://github.com/networkx/networkx/issues/1382).
 As discussed in [#1382](https://github.com/networkx/networkx/issues/1382), 2.0 would try to avoid bringing a lot of new backward incompatible changes. We already have lot of new functionalities. So, the main focus for NetworkX 2.0 should be renaming the _iter functions, and we will be breaking backward compatibility by doing the current changes and it is much easier for people to adapt code to backwards incompatible changes when the number of changes are small and fairly insignificant. This https://github.com/ysitu/networkx/commit/bfce79ab2af50f5a7e7769d36b8c40909985e4c9 will be used as the starting point for the renaming of _iter functions. 
 
-The first part of the summer will be focused on renaming _iter functions, cleaning and reorganising the existing code as decided by the community, updating documentation, tests and getting ready for NetworkX 2.0. As there will be many different opinions regarding the new API design, discussion regarding the design specification with the community will be a major part of the new API. Redefining a new API will be done over the renaming summer and post summer too. The new API will be implemented in a different branch.
+The first part of the summer will be focused on renaming _iter functions, cleaning and reorganising the existing code as decided by the community, updating documentation, tests and getting ready for NetworkX 2.0. An example for the change:
+``` python
+def nodes_iter(self, data=False):
+      if data:
+            return iter(self.node.items())
+      return iter(self.node)     
+def nodes(self, data=False):
+      return list(self.nodes_iter(data=data))
+```
+will change to
+``` python
+def nodes(self, data=False):
+      if data:
+            return iter(self.node.items())
+      return iter(self.node)
+```
+
+As there will be many different opinions regarding the new API design, discussion regarding the design specification with the community will be a major part of the new API. Redefining a new API will be done over the renaming summer and post summer too. The new API will be implemented in a different branch.
 
 The project will end with updating the documentation, unit tests, adding more examples, and writing a wrap up report on significant changes in NetworkX 2.0
 
