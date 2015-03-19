@@ -61,6 +61,13 @@ def nodes(self, data=False):
             return iter(self.node.items())
       return iter(self.node)
 ```
+which leads to 
+``` 
+Ran 2574 tests in 32.606s
+
+FAILED (SKIP=8, errors=246, failures=116)
+```
+
 
 As there will be many different opinions regarding the new API design, discussion regarding the design specification with the community will be a major part of the new API. Redefining a new API will be done over the renaming summer and post summer too. The new API will be implemented in a different branch.
 
@@ -77,13 +84,13 @@ A rough timeline:
 * Working on issues and pending PRs in https://github.com/networkx/networkx/milestones/networkx-2.0
 * Discussion about the API Design specification 
 
-#####  May 25 - July 15
+#####  May 25 - July 7
 * Working on renaming _iter functions.
 * Updating the documentation and tests as necessary. 
 * Further discussion about the API design.
 * Cleaning and reorganising the current codebase as required and decided. 
 
-##### July 15 - August 21
+##### July 7 - August 21
 * Working on the implementation of the new API design.
 * Cleaning and reorganising the current codebase as required and decided. 
 
