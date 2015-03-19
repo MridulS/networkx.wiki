@@ -67,7 +67,7 @@ Ran 2574 tests in 32.606s
 
 FAILED (SKIP=8, errors=246, failures=116)
 ```
-
+We can see that changing one function breaks the code significantly. The major part would be to fix these issues for every function which has _iter suffix.
 
 As there will be many different opinions regarding the new API design, discussion regarding the design specification with the community will be a major part of the new API. Redefining a new API will be done over the renaming summer and post summer too. The new API will be implemented in a different branch.
 
