@@ -10,7 +10,7 @@
 
 I am currently a second year undergraduate student double majoring in Mathematics and Electronics Engineering. I have done formal course work on graphs and networks as part of my college courses. I have been using Python and Git for more than 2 years now, and I am comfortable with them. I am also comfortable with working on C. I work on an OS X machine with vim and sublime as my text editors. I started contributing to open source projects a year back, I did some contributions to sympy. I work with the registration office of my university, and have created many softwares to facilitate course registration and generating time tables for the students.
 
-I started using NetworkX in early December,2014 and started contributing to the open source project in early February, 2014. Currently I am working on the following PRs:
+I started using NetworkX in early December,2014 and started contributing to the open source project in early February, 2015. Currently I am working on the following PRs:
 
 * [#1413](https://github.com/networkx/networkx/pull/1413)
 Expose transitive_clousure and antichains in the public API 
