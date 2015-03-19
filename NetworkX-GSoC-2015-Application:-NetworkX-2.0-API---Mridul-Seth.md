@@ -4,7 +4,8 @@
 **University**: BITS Pilani, India <br/>
 **E-Mail**: seth.mridul@gmail.com <br/>
 **GitHub**: MridulS <br/>
-**IRC**: mridul_seth
+**IRC**: mridul_seth <br/>
+**Blog**: [mseth.me](http://mseth.me) -- Under Construction --
 
 ## Background
 
