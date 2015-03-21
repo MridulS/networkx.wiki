@@ -9,7 +9,6 @@
 **Email:**: himanshu2014iit@gmail.com
 
 **IRC:** orkohunter
-
 **Github:** [OrkoHunter](https://www.github.com/orkohunter)
 
 **Blog:** http://blog.himanshumishra.in
@@ -30,8 +29,8 @@ Related to the add-ons, in [#1325](https://www.github.com/networkx/networkx/issu
 Integration doesn't seem to have a single and best way. There are mixed ideas discussed in [#1167](https://github.com/networkx/networkx/issues/1167) to choose the way of implementation.
 As I sum up, there are mainly two ways to do this.
 
-1. Handling every add-on package in `networkx.external`. All of their necessary modules would reside in the respective sub-directory of the package in `networkx.external`. Then writing codes to NetworkX that interfaces between NetworkX objects and bare lists/arrays expected by the add-on package. Decorators and namespaces can be handled in `networkx.utils`. And lastly, changing `setup.py` to handle installation related issues, the way Cython works. When Cython is not available, it would skip the installation part of the add-on and everything would work as if there is no add-on system for NetworkX.
-But this will lead to complication as all those codes in NetworkX for the add-on packages and their modules itself would still remain there, unused and counterproductive. That's why we should go on for the other way.
+1. Handling every add-on package in `networkx.external`. All of their necessary modules would reside in the respective sub-directory of the package in `networkx.external`. Then writing code to NetworkX that interfaces between NetworkX objects and bare lists/arrays expected by the add-on package. Decorators and namespaces can be handled in `networkx.utils`. And lastly, changing `setup.py` to handle installation related issues, the way Cython works. When Cython is not available, it would skip the installation part of the add-on and everything would work as if there is no add-on system for NetworkX.
+But this will lead to complication as all those code in NetworkX for the add-on packages and their modules itself would still remain there, unused and counterproductive. That's why we should go on for the other way.
 
 2. Having add-ons as "optional components" under NetworkX umbrella. First of all NetworkX proper should not take those add-ons for granted that they would reliably exist. If so, then they should become an integral part of NetworkX alike NumPy and SciPy. Further, adding more add-ons should be as smooth as appending a list of add-ons. So, the idea is that `setup.py` should inspect and load configurations from `networkx.addons` and let the add-ons decide whether they can be installed or not.
 
