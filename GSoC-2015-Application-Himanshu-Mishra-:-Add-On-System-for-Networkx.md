@@ -35,7 +35,10 @@ But this will lead to complication as all those code in NetworkX for the add-on 
 
 2. Having add-ons as "optional components" under NetworkX umbrella. First of all NetworkX proper should not take those add-ons for granted that they would reliably exist. If so, then they should become an integral part of NetworkX alike NumPy and SciPy. Further, adding more add-ons should be as smooth as appending a list of add-ons. So, the idea is that `setup.py` should inspect and load configurations from `networkx.addons` and let the add-ons decide whether they can be installed or not.
 
+My work can be divided into three phases.
 
+####Phase 1: Working with METIS
+METIS is truly an amazing software package.
 
 ##Execution (Prototype)
 --To Do--
@@ -102,4 +105,16 @@ But this will lead to complication as all those code in NetworkX for the add-on 
 
 I would be able to devote 40 - 50 hours a week during the project, since I have no other big project devoted for the summer. My summer vacations start by 29 April and I'll not be engaged in vacations. My academic year would begin by July 17, but for the first month I would still be able to devote around 40 hours, since there would be no tests/exams.
 
-##References   
+---
+
+
+### Notes
+
+* I have no commitment during summer which means I'm free to work completely on my project.
+
+* I am very enthusiastic about my work being beneficial to other people in the open source community. I'll keep on seeing the work done by me and fixing issues if they emerge in futute.
+
+---
+
+### References
+
