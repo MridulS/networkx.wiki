@@ -48,35 +48,18 @@ But this will lead to complication as all those code in NetworkX for the add-on 
 
 My work can be divided into three phases.
 
-####Phase 1: Working with METIS
+####Phase 1: Designing the approach for add-on implementation
 
-METIS is a set of serial programs written in C, used for partitioning graphs, partitioning finite element meshes, and producing fill reducing orderings for sparse matrices. It is a truly amazing software. Some of its key features are
+A separate repository under NetworkX umbrella on Github will be hosted as `NetworkX-<addon>` containing the add-on source files, tests and code files written for Cython. The python wrapper, however will be present in the NetworkX proper package. For example, a module named `partition` will be created in `networkx.addons.<add-on>` to provide the partitioning functionality for NetworkX.
 
-* High Quality Partitions
 
-* High Speed
+####Phase 2: Working with two graph libraries and hosting the add-ons on Github
 
-* Efficient Low fill orderings
+I will have to show that the implemented add-on system works. For this I'll have to implement two officially sanctioned add-ons and host them on github. For this I choose the following two libraries-
 
-A separate repository under NetworkX umbrella on Github will be hosted as `NetworkX-metis` containing the METIS source files, tests and code files written for Cython. The python wrapper, however will be present in the NetworkX proper package. For example, a module named `partition` will be created in `networkx.addons.metis` to provide the partitioning functionality for NetworkX.
+1. METIS is a set of serial programs written in C, used for partitioning graphs, partitioning finite element meshes, and producing fill reducing orderings for sparse matrices. It is a truly amazing software. Some of its key features are High Quality Partitions, Extraordinary speed and production of efficient low fill orderings.
 
-####Phase 2: Working with LEMON Graph Library
-
-LEMON is graph library written in the C++ language provides implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks. LEMON is an abbreviation of Library for Efficient Modeling and Optimization in Networks. LEMON employs generecity in C++ by using templates. 
-
-LEMON provides 
-
-* Graph structures and related tools
-* Graph search algorithms
-* Shortest path algorithms
-* Maximum flow algorithms
-* Minimum cost flow algorithms
-* Minimum cut algorithms
-* Connectivity and other graph properties
-* Maximum cardinality and minimum cost perfect matching algorithms
-* Minimum cost spanning tree algorithms
-* Approximation algorithms
-* Auxiliary algorithms
+2. LEMON is graph library written in the C++ language provides implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks. LEMON is an abbreviation of Library for Efficient Modeling and Optimization in Networks. LEMON employs generecity in C++ by using templates. 
 
 ##Execution (Prototype)
 --To Do--
