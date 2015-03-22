@@ -139,7 +139,7 @@ I would be able to devote 40 - 50 hours a week during the project, since I have 
 
 ### References
 
-* Links for the addon overviews
+* Overview of graph libraries
 http://lemon.cs.elte.hu/trac/lemon;
 http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
 * Source codes http://people.sc.fsu.edu/~jburkardt/c_src/metis/metis.html;
