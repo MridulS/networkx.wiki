@@ -150,7 +150,7 @@ I would be able to devote 40 - 50 hours a week during the project, since I have 
 
 * I have no commitment during summer which means I'm free to work completely on my project.
 
-* I am very enthusiastic about my work being beneficial to other people in the open source community. I'll keep on seeing the work done by me and fixing issues if they emerge in futute.
+* I am very enthusiastic about my work being beneficial to other people in the open source community. I'll keep on seeing the work done by me and fixing issues if they emerge in future.
 
 ---
 
