@@ -139,10 +139,11 @@ I would be able to devote 40 - 50 hours a week during the project, since I have 
 
 ### References
 
-* METIS overview http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
-* METIS source code http://people.sc.fsu.edu/~jburkardt/c_src/metis/metis.html
-* Related issue https://github.com/networkx/networkx/issues/1167
-* LEMON Graph Library overview http://lemon.cs.elte.hu/trac/lemon
-* LEMON Source http://lemon.cs.elte.hu/trac/lemon/wiki/Downloads
-* Related issue https://github.com/networkx/networkx/issues/1325
+* Links for the addon overviews
+http://lemon.cs.elte.hu/trac/lemon;
+http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
+* Source codes http://people.sc.fsu.edu/~jburkardt/c_src/metis/metis.html;
+http://lemon.cs.elte.hu/trac/lemon/wiki/Downloads
+* Related issues https://github.com/networkx/networkx/issues/1167;
+https://github.com/networkx/networkx/issues/1325
 
