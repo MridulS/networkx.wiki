@@ -100,6 +100,6 @@ But this will lead to complication as all those code in NetworkX for the add-on 
 
 **Future Work -** Continue working over the add-on system forever. I'll love to see future implementations on it. :)
 
-I would be able to devote 40 - 50 hours a week during the project, since I have no other big project devoted for the summer and I won't be on any vacations. My academic year would begin by July 17, but for the first month I would still be able to devote around 40 hours, since there would be no tests/exams.
+I would be able to devote 40 - 50 hours a week during the project, since I have no other big project devoted for the summer. My summer vacations start by 29 April and I'll not be engaged in vacations. My academic year would begin by July 17, but for the first month I would still be able to devote around 40 hours, since there would be no tests/exams.
 
 ##References   
