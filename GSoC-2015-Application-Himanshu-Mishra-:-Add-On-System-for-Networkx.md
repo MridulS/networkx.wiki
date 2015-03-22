@@ -34,7 +34,7 @@ I am a first year student of IIT Kharagpur, India. I'm pursuing a degree in Math
 
 NetworkX being a pure python library provides a swift way for people to use it because python doesn't need a compiler, so everything goes smoothly on the python interpreter. In spite of that, it is realized that there also exists other graph packages written in other programming languages. While they being written in compiled languages, they offer rich functionalities whose reimplementation in Python is an important task. Some of the common fuctionalities between networkx and other packages have greater performance in them due to their use of compiled languages. This motivates us strongly to integrate them with NetworkX and make it more awesome.
 
-Related to the add-ons, in [#1325](https://www.github.com/networkx/networkx/issues/1325) it was suggested to remove the drawing package out of the NetworkX core package. The thought is that graph drawing would be more interesting in developing purposes for those developers who are interested in visual elements, external graphics packages rather than algorithms and data structures. Keeping it under NetworkX umbrella as `NetworkX-Matplotlib` would make it more easier to develop and maintain.
+Related to the add-ons, in [#1325](https://www.github.com/networkx/networkx/issues/1325) it was suggested to remove the drawing package out of the NetworkX core package. The thought is that graph drawing should be more interesting for developing purposes for those developers who are interested in visual elements, external graphics packages rather than algorithms and data structures. Keeping it under NetworkX umbrella as `NetworkX-Matplotlib` would make it more easier to develop and maintain.
 
 ##The Plan   
 
@@ -59,7 +59,7 @@ I will have to show that the implemented add-on system works. For this I'll have
 
 1. METIS is a set of serial programs written in C, used for partitioning graphs, partitioning finite element meshes, and producing fill reducing orderings for sparse matrices. It is a truly amazing software. Some of its key features are High Quality Partitions, Extraordinary speed and production of efficient low fill orderings.
 
-2. LEMON is graph library written in the C++ language provides implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks. LEMON is an abbreviation of Library for Efficient Modeling and Optimization in Networks. LEMON employs generecity in C++ by using templates. 
+2. LEMON is graph library written in the C++ language which provides implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks. LEMON is an abbreviation of Library for Efficient Modeling and Optimization in Networks. LEMON employs generecity in C++ by using templates. 
 
 ##Execution (Prototype)
 --To Do--
