@@ -35,10 +35,70 @@ But this will lead to complication as all those code in NetworkX for the add-on 
 2. Having add-ons as "optional components" under NetworkX umbrella. First of all NetworkX proper should not take those add-ons for granted that they would reliably exist. If so, then they should become an integral part of NetworkX alike NumPy and SciPy. Further, adding more add-ons should be as smooth as appending a list of add-ons. So, the idea is that `setup.py` should inspect and load configurations from `networkx.addons` and let the add-ons decide whether they can be installed or not.
 
 
+
 ##Execution (Prototype)
 --To Do--
 
 ##Timeline(Tentative)   
---To Do--
+
+**Community Bonding Period (27 April - 25 May)**
+
+**Goal**: Community Bonding
+
+* The principle focus in this period would be studying in detail, the functionalities of NetworkX. making notes, so as to compare them with that of the add-ons.
+
+* I'll ask guidance from my mentor upon the functioning of the add-on because I feel that would be the most challenging part of my project.
+
+* If possible, I would also start coding in this phase only, so that I get a head-start
+
+**Week 1 - Week 2 (25 May - 9 June)**
+
+**Goal**: Modifying METIS for use
+
+* In this period I'll be working on the original package of METIS under the hosted repository NetworkX-Metis, to modify it to work with Cython.
+
+* As soon as I get familiar with the METIS libraries, after modifying it, I'll head to write code for NetworkX
+
+**Week 3 - Week 4 (10 June - 26 June)**
+
+**Goal**: Writing Code into NetworkX, Writing tests
+
+* In this period, I'll be writing Python wrappers of METIS graph partitioning functions.
+
+* I'll also be writing tests along with it
+
+**Mid term Evaluation**
+
+* Having a fully functioning METIS add-on 
+
+* Fix bugs if any
+
+**Week 5 - Week 7 (27 June - 17 July)**
+
+**Goal**: Modifying Lemon Graph Library for use
+
+* Lemon Graph Library has more varied functionalities. This period will be dedicated to studying and modifying the functions to be used.
+
+* As soon as I'll finish modifying the Lemon graph packages, I'll head forward to write code to NetworkX.
+
+**Week 8 - Week 10 (18 July - 7 August)**
+
+**Goal**: Writing code to NetworkX, Writing tests
+
+* In this period I'll be writing Python wrappers of Lemon Graph library functions
+
+* Finishing the add-on after writing tests
+
+**Week 11 - Week 12 (8 August - 21 August)**
+
+**Goal**: Working with NetworkX-Matplotlib
+
+* Remove NetworkX drawing package out of the proper package and implement it as a add-on for NetworkX while it being hosted on github under the umbrella of NetworkX.
+
+* Finishing/fixing bugs for existing add-ons so far.
+
+**Future Work -** Continue working over the add-on system forever. I'll love to see future implementations on it. :)
+
+I would be able to devote 40 - 50 hours a week during the project, since I have no other big project devoted for the summer and I won't be on any vacations. My academic year would begin by July 17, but for the first month I would still be able to devote around 40 hours, since there would be no tests/exams.
 
 ##References   
