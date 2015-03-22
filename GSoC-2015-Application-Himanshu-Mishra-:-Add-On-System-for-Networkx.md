@@ -49,7 +49,34 @@ But this will lead to complication as all those code in NetworkX for the add-on 
 My work can be divided into three phases.
 
 ####Phase 1: Working with METIS
-METIS is truly an amazing software package.
+
+METIS is a set of serial programs written in C, used for partitioning graphs, partitioning finite element meshes, and producing fill reducing orderings for sparse matrices. It is a truly amazing software. Some of its key features are
+
+* High Quality Partitions
+
+* High Speed
+
+* Efficient Low fill orderings
+
+A separate repository under NetworkX umbrella on Github will be hosted as `NetworkX-metis` containing the METIS source files, tests and code files written for Cython. The python wrapper, however will be present in the NetworkX proper package. For example, a module named `partition` will be created in `networkx.addons.metis` to provide the partitioning functionality for NetworkX.
+
+####Phase 2: Working with LEMON Graph Library
+
+LEMON is graph library written in the C++ language provides implementations of common data structures and algorithms with focus on combinatorial optimization tasks connected mainly with graphs and networks. LEMON is an abbreviation of Library for Efficient Modeling and Optimization in Networks. LEMON employs generecity in C++ by using templates. 
+
+LEMON provides 
+
+* Graph structures and related tools
+* Graph search algorithms
+* Shortest path algorithms
+* Maximum flow algorithms
+* Minimum cost flow algorithms
+* Minimum cut algorithms
+* Connectivity and other graph properties
+* Maximum cardinality and minimum cost perfect matching algorithms
+* Minimum cost spanning tree algorithms
+* Approximation algorithms
+* Auxiliary algorithms
 
 ##Execution (Prototype)
 --To Do--
@@ -128,4 +155,11 @@ I would be able to devote 40 - 50 hours a week during the project, since I have 
 ---
 
 ### References
+
+* METIS overview http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
+* METIS source code http://people.sc.fsu.edu/~jburkardt/c_src/metis/metis.html
+* Related issue https://github.com/networkx/networkx/issues/1167
+* LEMON Graph Library overview http://lemon.cs.elte.hu/trac/lemon
+* LEMON Source http://lemon.cs.elte.hu/trac/lemon/wiki/Downloads
+* Related issue https://github.com/networkx/networkx/issues/1325
 
