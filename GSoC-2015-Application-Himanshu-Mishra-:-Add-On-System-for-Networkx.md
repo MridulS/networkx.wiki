@@ -1,3 +1,14 @@
+## Table of Contents
+
+* [Basic Information](#basic-information)
+* [Personal Background](#personal-background)
+* [The Project](#the-project)
+* [Execution (Prototype)](#execution-prototype)
+* [Timeline (Tentative)](#timelinetentative)
+* [Notes](#notes)
+* [References](#references)
+
+---
 # About Me   
 
 ## Basic Information
