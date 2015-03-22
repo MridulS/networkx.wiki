@@ -52,7 +52,7 @@ My work can be divided into three phases.
 
 A separate repository under NetworkX umbrella on Github will be hosted as `NetworkX-<addon>` containing the add-on source files, tests and code files written for Cython. The python wrapper, however will be present in the NetworkX proper package. For example, a module named `partition` will be created in `networkx.addons.<add-on>` to provide the partitioning functionality for NetworkX.
 
-Regarding `setup.py`, it should not be edited for each and every add-on. This will inflate the file very quickly. Rather it should inspect in `networkx.addon` for the add-ons to be installed. 
+Regarding `setup.py`, it will not be edited for each and every add-on to avoid the condition which will quickly inflate the file. Rather it will inspect `networkx.addon`, so the add-ons which are present, will be installed leaving no conflictions with those which are not present but are mentioned in `networkx.addons`.
 
 ####Phase 2: Working with two graph libraries and hosting the add-ons on Github
 
