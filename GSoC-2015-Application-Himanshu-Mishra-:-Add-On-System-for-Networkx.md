@@ -141,7 +141,7 @@ Additionally I'll be writing tests side by side. Solving all the bugs in the las
 
 **Future Work -** Continue working over the add-on system forever. I'll love to see future implementations on it.
 
-I'll be writing my notes through out the progress. Later on I'll write IPython notebooks tutorials for the work I've done.
+I'll be writing my notes through out the progress. Later on I'll write IPython notebook tutorials for the work I'll have done.
 
 I would be able to devote 40 - 50 hours a week during the project, since I have no other big project devoted for the summer. My summer vacations start by 29 April and I'll not be engaged in vacations. My academic year would begin by July 17, but for the first month I would still be able to devote around 40 hours, since there would be no tests/exams.
 
