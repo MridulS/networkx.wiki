@@ -72,6 +72,8 @@ Both these add-ons will be hosted on Github under NetworkX umbrella. I plan to w
 
 In this period, I will use the implemented add-on system to have the drawing package out of networkx main repository and be implemented as an add-on being hosted as a separate sub-repository under NetworkX umbrella as `networkx-matplotlib`. This will not be similar to implementing a C/C++ add-on as it will not require any wrapper or Cython. This will be a straight forward implementation of a python module as an add-on.
 
+Additionally I'll be writing tests side by side. Solving all the bugs in the last is really a bad idea as compared to not letting them emerge. However, if any hiccups still persists, I'll try to solve them before merging the final work.
+
 ##Execution (Prototype)
 
 --To do--
