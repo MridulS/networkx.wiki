@@ -85,9 +85,9 @@ Additionally I'll be writing tests side by side. Solving all the bugs in the las
 
 **Goal**: Community Bonding
 
-* The principle focus in this period would be studying in detail, the functionalities of NetworkX. making notes, so as to compare them with that of the add-ons.
+* The principle focus in this period would be studying in detail, the functionalities of NetworkX, making notes, so as to compare them with that of the add-ons.
 
-* I'll ask guidance from my mentor upon the functioning of the add-on because I feel that would be the most challenging part of my project.
+* I'll ask guidance from my mentor upon the functioning of the add-on because that is the most crucial part of my project.
 
 * If possible, I would also start coding in this phase only, so that I get a head-start
 
