@@ -25,6 +25,8 @@
 
 **Blog:** http://blog.himanshumishra.in
 
+**Timezone:** IST (UTC +5:30)
+
 ## Personal Background
 
 I am a first year student of IIT Kharagpur, India. I'm pursuing a degree in Mathematics and Computing. I work on Linux Mint 17 LTS. I love Sublime Text for its slick user interface, extraordinary features and amazing performance. I'm proficient in C and Python. I like Python because it easily lets me convert my ideas into code.
@@ -147,4 +149,3 @@ http://glaros.dtc.umn.edu/gkhome/metis/metis/overview
 http://lemon.cs.elte.hu/trac/lemon/wiki/Downloads
 * Related issues https://github.com/networkx/networkx/issues/1167;
 https://github.com/networkx/networkx/issues/1325
-
