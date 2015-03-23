@@ -93,15 +93,17 @@ Additionally I'll be writing tests side by side. Solving all the bugs in the las
 
 **Week 1 - Week 2 (25 May - 9 June)**
 
-**Goal**: Modifying METIS for use
+**Goal**: Creating the add-on system
 
-* In this period I'll be working on the original package of METIS under the hosted repository NetworkX-Metis, to modify it to work with Cython.
+* I'll create the general add-on system skeletal. I'll finish when NetworkX will be ready to be implemented with add-ons.
 
-* As soon as I get familiar with the METIS libraries, after modifying it, I'll head to write code for NetworkX
+* I'll also draw the skeletal of the sub-repositories. By this week, the first networkx-<add-on> will be hosted on Github.
 
 **Week 3 - Week 4 (10 June - 26 June)**
 
-**Goal**: Writing Code into NetworkX, Writing tests
+**Goal**: Implementing METIS
+
+* I'll start first with implementing METIS. I'll take [ysitu's](https://www.github.com/ysitu) [work](https://github.com/ysitu/networkx/commit/bd0cf745e327e8410290f5b8f21f98e1d836b59a) as my starting point.
 
 * In this period, I'll be writing Python wrappers of METIS graph partitioning functions.
 
@@ -109,7 +111,7 @@ Additionally I'll be writing tests side by side. Solving all the bugs in the las
 
 **Mid term Evaluation**
 
-* Having a fully functioning METIS add-on 
+* Having fully functioning add-on sytem with one nontrivial add-on working properly.
 
 * Fix bugs if any
 
@@ -137,7 +139,9 @@ Additionally I'll be writing tests side by side. Solving all the bugs in the las
 
 * Finishing/fixing bugs for existing add-ons so far.
 
-**Future Work -** Continue working over the add-on system forever. I'll love to see future implementations on it. :)
+**Future Work -** Continue working over the add-on system forever. I'll love to see future implementations on it.
+
+I'll be writing my notes through out the progress. Later on I'll write IPython notebooks tutorials for the work I've done.
 
 I would be able to devote 40 - 50 hours a week during the project, since I have no other big project devoted for the summer. My summer vacations start by 29 April and I'll not be engaged in vacations. My academic year would begin by July 17, but for the first month I would still be able to devote around 40 hours, since there would be no tests/exams.
 
