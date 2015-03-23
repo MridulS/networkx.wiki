@@ -21,9 +21,17 @@
 **Blog:** http://blog.himanshumishra.in<br/>
 **Timezone:** IST (UTC +5:30)<br/>
 
-## Personal Background
+## Background work and Programming Skills
 
-I am a first year student of IIT Kharagpur, India. I'm pursuing a degree in Mathematics and Computing. I work on Linux Mint 17 LTS. I love Sublime Text for its slick user interface, extraordinary features and amazing performance. I'm proficient in C and Python. I like Python because it easily lets me convert my ideas into code.
+I am a first year student of IIT Kharagpur, India. I'm pursuing a degree in Mathematics and Computing. I work on Linux Mint 17 LTS. I use Sublime Text for development and VIM for SSH sessions. I'm proficient in C and Python. 
+
+Python easily lets me convert my ideas into code. I like it mainly because it is an interpreted language which gives you freedom to do so much things dynamically. Prototyping anything in Python is very easy and requires less man-work than any other programming language. I like IPython a lot. I have very great experience reading tutorials on IPython notebooks specially the one for numpy.
+
+Since I started programming as a web developer, I used django all the time which made me familiar with Python in the beginning.
+
+I like `itertools` because of its magical functions which are written to handle iteration based algorithms. They are fast and use memory efficiently.
+
+I know how to use Git and Github. If I am stuck, I go to Google and always come back with a solution.
 
 #The Project   
 ##The Problem and Motivation   
