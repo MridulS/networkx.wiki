@@ -20,7 +20,7 @@
 ## Alternative backend data structures
 ### Potential participants
 * Mentors: **@Midnighter** **@chebee7i**
-* Students:  **[@rashoodkhan](https://github.com/networkx/networkx/wiki/Adjacency-Matrix-Addon-Project-Proposal---Rashid-Khan)** **[@JuanBc](https://github.com/networkx/networkx/wiki/GSoC-2015-Application-Juan-BC-:-Alternative-backends-for-storing-graph-data)** **[@gcetusic](https://github.com/networkx/networkx/wiki/GSOC-2015-proposal:-Graph-data-backend-API)** **[@lucjon](https://github.com/networkx/networkx/wiki/GSoC-2015-Application-%28Lucas-Jones%29:-Adjacency-matrix-representation)**
+* Students:  **[@rashoodkhan](https://github.com/networkx/networkx/wiki/Adjacency-Matrix-Addon-Project-Proposal---Rashid-Khan)** **[@JuanBc](https://github.com/networkx/networkx/wiki/GSoC-2015-Application-Juan-BC-:-Alternative-backends-for-storing-graph-data)** **[@gcetusic](https://github.com/networkx/networkx/wiki/GSOC-2015-proposal:-Graph-data-backend-API)** **[@lucjon](https://github.com/networkx/networkx/wiki/GSoC-2015-Application-%28Lucas-Jones%29:-Adjacency-matrix-representation)** **[@pmkalshetti](https://github.com/networkx/networkx/wiki/GSoC-2015-Application-Pratik-Kalshetti:-NetworkX---Alternative-backends-for-storing-graph-data)**
 
 ### Proposed deliverables
 * Graph storage schemes using non-dict data structures (SciPy dense/sparse matrices, database, etc.)
