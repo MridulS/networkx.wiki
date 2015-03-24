@@ -97,7 +97,7 @@ Additionally I'll be writing tests side by side. Solving all the bugs in the las
 
 * I'll create the general add-on system skeletal. I'll finish when NetworkX will be ready to be implemented with add-ons.
 
-* I'll also draw the skeletal of the sub-repositories. By this week, the first networkx-<add-on> will be hosted on Github.
+* I'll also draw the skeletal of the sub-repositories. By this week, the first networkx- <add-on> will be hosted on Github.
 
 **Week 3 - Week 4 (10 June - 26 June)**
 
