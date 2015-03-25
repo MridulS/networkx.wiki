@@ -15,7 +15,7 @@
 
 **Name:** Himanshu Mishra<br/>
 **University**: [Indian Institute of Technology, Kharagpur](http://en.wikipedia.org/wiki/Indian_Institute_of_Technology_Kharagpur)<br/>
-**Email:**: himanshu2014iit@gmail.com<br/>
+**Email:** himanshu2014iit@gmail.com<br/>
 **IRC:** orkohunter<br/>
 **Github:** [OrkoHunter](https://www.github.com/orkohunter)<br/>
 **Blog:** http://blog.himanshumishra.in<br/>
@@ -48,7 +48,7 @@ As I sum up, there are mainly two ways to do this.
 1. Handling every add-on package in `networkx.external`. All of their necessary modules would reside in the respective sub-directory of the package in `networkx.external`. Then writing code to NetworkX that interfaces between NetworkX objects and bare lists/arrays expected by the add-on package. Decorators and namespaces can be handled in `networkx.utils`. And lastly, changing `setup.py` to handle installation related issues, the way Cython works. When Cython is not available, it would skip the installation part of the add-on and everything would work as if there is no add-on system for NetworkX.
 But this will lead to complication as all those code in NetworkX for the add-on packages and their modules itself would still remain there, unused and counterproductive. That's why we should go on for the other way.
 
-2. Having add-ons as "optional components" under NetworkX umbrella. First of all NetworkX proper should not take those add-ons for granted that they would reliably exist. If so, then they should become an integral part of NetworkX alike NumPy and SciPy. Further, adding more add-ons should be as smooth as appending a list of add-ons. So, the idea is that `setup.py` should inspect and load configurations from `networkx.addons` and let the add-ons decide whether they can be installed or not.
+2. Having add-ons as "optional components" under NetworkX umbrella. First of all NetworkX proper should not take those add-ons for granted that they would reliably exist. If so, then they should become an integral part of NetworkX alike NumPy and SciPy. Further, adding more add-ons should be as smooth as appending a list of add-ons. So, the idea is that `setup.py` should inspect and load configurations from `networkx.external.addons` and let the add-ons decide whether they can be installed or not.
 
 My work can be divided into three phases.
 
@@ -56,7 +56,7 @@ My work can be divided into three phases.
 
 A separate repository under NetworkX umbrella on Github will be hosted as `networkx-<addon>` containing the add-on source files, tests and code files written for Cython. The python wrapper, however will be present in the NetworkX proper package. For example, a module named `partition` will be created in `networkx.addons.<add-on>` to provide the partitioning functionality for NetworkX.
 
-Regarding `setup.py`, it will not be edited for each and every add-on to avoid the condition which will quickly inflate the file. Rather it will inspect `networkx.addon`, so the add-ons which are present, will be installed leaving no conflictions with those which are not present but are mentioned in `networkx.addons`.
+Regarding `setup.py`, it will not be edited for each and every add-on to avoid the condition which will quickly inflate the file. Rather it will inspect `networkx.external.addons`, so the add-ons which are present, will be installed leaving no conflictions with those which are not present but are mentioned in `networkx.addons`.
 
 ####Phase 2: Working with two graph libraries and hosting the add-ons on Github
 
