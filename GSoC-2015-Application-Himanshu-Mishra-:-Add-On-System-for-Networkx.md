@@ -14,11 +14,13 @@
 ## Basic Information
 
 **Name:** Himanshu Mishra<br/>
-**University**: [Indian Institute of Technology, Kharagpur](http://en.wikipedia.org/wiki/Indian_Institute_of_Technology_Kharagpur)<br/>
+**University:** [Indian Institute of Technology, Kharagpur](http://en.wikipedia.org/wiki/Indian_Institute_of_Technology_Kharagpur)<br/>
+**Major:** Mathematics and Computing
 **Email:** himanshu2014iit@gmail.com<br/>
 **IRC:** orkohunter<br/>
 **Github:** [OrkoHunter](https://www.github.com/orkohunter)<br/>
 **Blog:** http://blog.himanshumishra.in<br/>
+**Blog RSS Feed:** http://blog.himanshumishra.in/feeds/posts/default/-/networkx
 **Timezone:** IST (UTC +5:30)<br/>
 
 ## Background work and Programming Skills
