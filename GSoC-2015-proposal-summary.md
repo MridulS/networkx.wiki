@@ -11,7 +11,7 @@
 ## Add-on system
 ### Potential participants
 * Mentors: **@ysitu**
-* Students: **[@SanketDG](https://github.com/networkx/networkx/wiki/Add-on-system-for-NetworkX:-GSOC-2015-Application-Sanket-Dasgupta)** **[@OrkoHunter](https://github.com/networkx/networkx/wiki/GSoC-2015-Application-Himanshu-Mishra-:-Add-On-System-for-Networkx)**
+* Students: ~~**[@SanketDG](https://github.com/networkx/networkx/wiki/Add-on-system-for-NetworkX:-GSOC-2015-Application-Sanket-Dasgupta)**~~ **[@OrkoHunter](https://github.com/networkx/networkx/wiki/GSoC-2015-Application-Himanshu-Mishra-:-Add-On-System-for-Networkx)**
 
 ### Proposed deliverables
 * Add-on system proper
