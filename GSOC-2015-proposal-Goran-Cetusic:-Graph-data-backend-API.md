@@ -34,6 +34,7 @@ Because this project would be implemented as part of GSOC there are a couple of 
 
 ##### Week 1 (25th May - 31st May):  
 * Defining clean generic methods for possible backends  
+* Representative benchmark suite for performance evaluation  
 
 ##### Week 2 (1st June - 7th June):  
 * Extracting the Python dict storage as a module  
