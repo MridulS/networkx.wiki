@@ -74,20 +74,26 @@ A rough timeline:
  
 #####April 27 - May 25 (Pre GSoC Period-Community Bonding Period)
 
-* Working on issues and pending PRs inhttps://github.com/networkx/networkx/milestones/networkx-2.0
+* Working on issues and pending PRs in [2.0](https://github.com/networkx/networkx/milestones/networkx-2.0)
+* Working on issues like [1120](https://github.com/networkx/networkx/issues/1120), [#793](https://github.com/networkx/networkx/issues/793), [#730](https://github.com/networkx/networkx/issues/730)
 * Discussion about the API Design specification
  
-#####May 25 - July 7
+#####May 25 - July 6
  
 * Working on renaming _iter functions.
 * Updating the documentation and tests as necessary.
 * Further discussion about the API design.
 * Cleaning and reorganising the current codebase as required and decided.
+* By this time the graph api will be ready for 2.0.
+* Get feedback for the code and solving bugs that pop up.
+* Some more work on [2.0](https://github.com/networkx/networkx/milestones/networkx-2.0) (?)
+* Making sure that the code is good enough to be merged in the master repo.
  
 #####July 7 - August 21
 
 * Working on the implementation of the new API design.
 * Cleaning and reorganising the current codebase as required and decided.
+* Final wrap up report detailing the changes in 2.0, and progress on the implementation of new API.
  
 #####August 21 - (Post GSoC)
 
@@ -108,16 +114,17 @@ A rough timeline:
  * May 3-15th University Exams (Community bonding period)
 
 * Have you applied with any other organizations? If so, do you have a preferred project/org? (This will help us in the event that more than one organization decides they wish to accept your proposal.)
+
  * Yes, I am also applying to GNS3, another sub org in PSF. I would love to work with both the organisations but I would prefer to work with NetworkX as I have been using/ working with them for a longer time. 
 
 ###Sub-organization specific information
 
 #### Background
 
-I am currently a second year undergraduate student double majoring in Mathematics and Electronics Engineering. I have done formal course work on graphs and networks as part of my college courses. I have been using Python and Git for more than 2 years now, and I am comfortable with them. I am also comfortable with working on C. I work on an OS X machine with vim and sublime as my text editors. I started contributing to open source projects a year back, I did some contributions to sympy. I work with the registration office of my university, and have created many softwares to facilitate course registration and generating time tables for the students.
+I have done formal course work on graphs and networks as part of my college courses. I have been using Python and Git for more than 2 years now, and I am comfortable with them. I am also comfortable with working on C. I work on an OS X machine with vim and sublime as my text editors. I started contributing to open source projects a year back, I did some contributions to sympy. I work with the registration office of my university, and have created many softwares to facilitate course registration and to generate time tables for the students.
 
-I started using NetworkX in early December,2014 and started contributing to the open source project in early February, 2015.
+I started using NetworkX in early December, 2014 and started contributing to the open source project in early February, 2015.
 
 My PR regarding the data keyword in G.neighbors [#1344](https://github.com/networkx/networkx/pull/1344) lead me to choose this project for GSoC. Further issues can be seen at https://github.com/networkx/networkx/issues?q=author%3AMridulS 
 
-I plan to invest 40 hours per week during the summer for this project.And about 10-15 hours per week for pre and post GSoC period. I plan to continue working for networkx after GSoC. I will also be writing a weekly blog about the progress during the summer. 
+I plan to invest 40 hours per week during the summer for this project. And about 10-15 hours per week for pre and post GSoC period. I plan to continue working for networkx after GSoC. I will also be writing a weekly blog about the progress during the summer. 
