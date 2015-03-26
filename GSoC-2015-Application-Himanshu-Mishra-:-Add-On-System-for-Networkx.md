@@ -78,7 +78,7 @@ Additionally I'll be writing tests side by side. Solving all the bugs in the las
 
 ##Prototype
 
-One of the most prime issues of this project is how the NetworkX API is going to be used while interaction with the add-ons. How the implementation of add-ons are going to change the original NetworkX core package. Such things got discussed in [#1429](https://github.com/networkx/networkx/issues/1429). 
+One of the prime issues of this project is how the NetworkX API is going to be used while interaction with the add-ons. How the implementation of add-ons are going to change the original NetworkX core package. Such things got discussed in [#1429](https://github.com/networkx/networkx/issues/1429). 
 
 There should be clear distinction between the results obtained by using the NetworkX algorithms and their equivalent ones in the add-on. For instance, say I want to use `some_func()` over some_graph `G`. The prototype looks like this
 
