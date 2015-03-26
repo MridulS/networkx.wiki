@@ -3,7 +3,7 @@
 * [Basic Information](#basic-information)
 * [Personal Background](#personal-background)
 * [The Project](#the-project)
-* [Execution (Prototype)](#execution-prototype)
+* [Prototype](#prototype)
 * [Timeline (Tentative)](#timelinetentative)
 * [Notes](#notes)
 * [References](#references)
@@ -15,12 +15,12 @@
 
 **Name:** Himanshu Mishra<br/>
 **University:** [Indian Institute of Technology, Kharagpur](http://en.wikipedia.org/wiki/Indian_Institute_of_Technology_Kharagpur)<br/>
-**Major:** Mathematics and Computing
+**Major:** Mathematics and Computing<br/>
 **Email:** himanshu2014iit@gmail.com<br/>
 **IRC:** orkohunter<br/>
 **Github:** [OrkoHunter](https://www.github.com/orkohunter)<br/>
 **Blog:** http://blog.himanshumishra.in<br/>
-**Blog RSS Feed:** http://blog.himanshumishra.in/feeds/posts/default/-/networkx
+**Blog RSS Feed:** http://blog.himanshumishra.in/feeds/posts/default/-/networkx<br/>
 **Timezone:** IST (UTC +5:30)<br/>
 
 ## Background work and Programming Skills
@@ -76,10 +76,50 @@ In this period, I will use the implemented add-on system to have the drawing pac
 
 Additionally I'll be writing tests side by side. Solving all the bugs in the last is really a bad idea as compared to not letting them emerge. However, if any hiccups still persists, I'll try to solve them before merging the final work.
 
-##Execution (Prototype)
+##Prototype
 
---To do--
+One of the most prime issues of this project is how the NetworkX API is going to be used while interaction with the add-ons. How the implementation of add-ons are going to change the original NetworkX core package. Such things got discussed in [#1429](https://github.com/networkx/networkx/issues/1429). 
 
+There should be clear distinction between the results obtained by using the NetworkX algorithms and their equivalent ones in the add-on. For instance, say I want to use `some_func()` over some_graph `G`. The prototype looks like this
+
+    >>> import networkx as nx
+    >>> from networkx.external.addons import lemon
+    
+    >>> G = nx.build_some_graph()
+    >>> #Result using networkx
+    >>> result_nx = nx.some_func(G, *args, **kwargs)
+    >>> #Result using lemon
+    >>> result_lemon = lemon.some_func(G, *args, **kwargs)
+
+In this way, any algorithm of any add-on need not to interfere with original algorithms of networkx. However, there arises a situation when someone is using networkx over their own code base which is pretty large. To them, it would be more handy to replace all the instances of networkx with algorithms of the add-on library. To meet this need, there can be something like `use_addon(addon.some_func)` in the local namespace.
+
+    >>> import networkx as nx
+    >>> from networkx.external.addons import lemon
+    
+    >>> G = nx.build_some_graph()
+    >>> #Result using networkx
+    >>> result_nx = nx.some_func(G, *args, **kwargs)
+   
+    >>> #Result using lemon
+    >>> result_lemon = lemon.some_func(G, *args, **kwargs)
+
+    >>> nx.use_addon(lemon.some_func)
+    >>> #Now nx.some_func will use lemon.
+    >>> result = nx.some_func(G, *args, **kwargs)
+
+Facilitating an add-on should be with more open options for the user. That's why both the APIs are favorable.
+
+While doing
+
+    >>> from networkx.external.addons import lemon
+This does not indicate that all the add-on functions will reside in that `networkx.external.addons` namespace. Those will be provided along with the bindings in the separately hosted addon package, like `networkx-lemon` in this case. So, to use its functions, we need to import them into the local namespace. So, the `lemon.py` in `networkx.external.addons` would be looking like this:
+
+```
+try:
+    from networkx-lemon import *
+except ImportError:
+    print("Please install networkx-lemon to use this add-on")  # Or maybe raise an exception?
+```    
 
 ##Timeline(Tentative)   
 
