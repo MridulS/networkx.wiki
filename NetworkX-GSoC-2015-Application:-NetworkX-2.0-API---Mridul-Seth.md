@@ -12,9 +12,9 @@ Sub-organization with whom you hope to work(*): NetworkX
 **Time zone(*)**: IST (UTC +5:30)<br/>
 **IRC handle including network**: mridul_seth@irc.freenode.net<br/>
 **Source control username(s)(*)**: MridulS (github)<br/>
-**Home Page(s)**: http://mseth.me ---Under-Construction--- <br/>
-**Blog(s)(*)**: http://mseth.me    ---Under-Construction--- <br/>
-**GSoC Blog RSS feed(*)**: http://mseth.me/feed.xml  --Under-Construction-- <br/>
+**Home Page(s)**: http://mseth.me<br/>
+**Blog(s)(*)**: http://mseth.me<br/>
+**GSoC Blog RSS feed(*)**: http://mseth.me/feed.xml<br/>
 
 ###University Information
 
