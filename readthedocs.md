@@ -24,4 +24,4 @@ With the above, you can manually initiate builds of the NetworkX documentation o
 2. In the sidebar, click on "Web Hooks & Services", then find and click on the "ReadTheDocs" service.
 3. Check the "Active" setting and click "Update Settings".
 
-Now each commit to an active branch on ReadTheDocs will automatically initiate a documentation rebuild.
+Now each commit to an active branch on ReadTheDocs will automatically initiate a documentation rebuild. Note that if the advanced settings are not set, then documentation builds will fail to import Matplotlib.
